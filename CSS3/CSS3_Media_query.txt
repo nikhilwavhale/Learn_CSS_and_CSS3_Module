@@ -1,0 +1,21 @@
+CSS3--Media Query
+-----------------------
+
+- to create responsive webpages we use media Query .
+<576px----------xl device(mobile)
+>=576px----------sm device(mobile,tab)
+>=768px----------md device(tab)
+>=992px----------lg device(desktop/laptop)
+>=1200px---------xl device(smart tv)
+
+
+
+task 
+---------
+
+xs - 1 container
+sm - 2 container
+md - 3 container
+lg - 4 container
+xl - 5 container
+

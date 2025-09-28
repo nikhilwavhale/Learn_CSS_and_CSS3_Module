@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            width: 10%;
+            height: 100px;
+            background-color:red;
+            animation-name: animation1;
+            animation-duration: 5s;
+            animation-fill-mode: forwards;
+            animation-iteration-count: infinite;
+            position: relative;
+        }
+        .one{
+            animation-timing-function: ease;
+        }
+        .two{
+            animation-timing-function: ease-in;
+        }
+        .three{
+            animation-timing-function: ease-in-out;
+        }
+        .four{
+            animation-timing-function: ease-out;
+        }
+        .five{
+            animation-timing-function: linear;
+        }
+        @keyframes animation1 {
+            from{left: 0%;}
+            to {left: 50%;}
+    
+        }
+    </style>
+</head>
+<body>
+    <div class="div1 one">ease</div>
+    <div class="div1 two">ease_in</div>
+    <div class="div1 three">ease-out</div>
+    <div class="div1 four">ease-in-out</div>
+    <div class="div1 five">linear</div>
+</body>
+</html>

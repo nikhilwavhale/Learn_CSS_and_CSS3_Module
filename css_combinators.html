@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .div1,p{
+
+        } */
+            /* descedant combinator (space) */
+    
+            /*.div p{
+                color: red;
+            }*/
+            /* child selector (>)  this selector is select only that p is not directly in div  */
+            
+             /*.div1 > p { 
+                color: red; 
+            } */
+
+            /* general sibling selector(~) this select whole p tag outside of the div  */
+            /*.div1 ~ p {
+                color: red;
+            }   */
+
+            /* adjacent sibling selector(+) */
+            /*.div1 + p {
+                color: red;
+            }*/
+
+        
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <p>paragraph1</p>
+        <p>paragraph2</p>
+        <span><p>paragraph3</p></span>
+        <p>paragraph4</p>
+    </div>
+    <p>paragraph5 ---outside of the container</p>
+    <p>paragraph6 ---outside of the container</p>
+</body>
+</html>

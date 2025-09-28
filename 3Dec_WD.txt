@@ -1,0 +1,76 @@
+CSS (Cascading style sheets):
+-----------------------------
+
+-- we can give an attractive look to our HTML pages 
+
+
+	Standard Syntax:
+	----------------
+
+	<style>
+		selector // any HTML Tag
+		{
+		property_name:value;	
+		}
+	p
+	{
+		color:red;
+	}
+	</style>
+
+There are three type of CSS:
+----------------------------
+
+1.inline css
+2.interanl css
+3.external css
+
+1. inline css:-
+-------------
+
+<body>
+	<P style="color:red">THIS IS A PARAGRAPH</P>
+</body>
+
+
+2.internal css:-
+---------------
+
+<head>
+	<style>
+		p
+		{
+	color:red;
+		}
+</head>
+<body>
+	<p> this is paragraph </p>
+</body>
+
+
+3.external css:-
+----------------
+
+in external css we want to make a file name with extention '.css'
+New file is called external css file .
+
+and we want to link with html file inside of <link> tag
+
+for ex:-
+--------
+
+myfile.css   <------  this is my css file 
+
+p
+{
+	color:red;
+}
+
+
+myfile.html  <------ this is my html file 
+
+<body>
+
+<p> this in my paragraph tag </p>
+
+</body>

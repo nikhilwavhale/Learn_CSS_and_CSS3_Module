@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            width: 10%;
+            height: 100px;
+            background-color: red;
+            transition-property: background-color,width;
+            /* transition-duration: 2s,3s; */
+            /* transition-delay: 3s; */
+                /* proper duration delay */
+            transition: background-color 2s,width 3s 2s ,height 2s 5s;
+        }
+        .div1:hover{
+            background-color: blue;
+            /* border: 2px solid black; */
+            width: 50%;
+            height: 500px;
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora sequi voluptates
+     </div>
+</body>
+</html>

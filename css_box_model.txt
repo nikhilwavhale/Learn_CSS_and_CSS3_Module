@@ -1,0 +1,9 @@
+css box model 
+-------------
+
+-border
+-content
+-margin   --> margin is used to give some space outside of the containeer   
+-padding --> padding is used to give some space inside of container and in between of margin and text
+
+<div></div>  <----- used to make container in page 

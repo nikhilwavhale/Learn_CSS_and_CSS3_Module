@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+        <style>
+            .htmlForm{
+                width: 50%;
+                /* border: 1px solid black; */
+                /* box-sizing: border-box; */
+            }
+            .text
+            {
+                width: 100%;
+                padding: 12px 10px;
+                box-sizing: border-box;
+                border: 1px solid rgb(141,138,138);
+                border-radius: 5px;
+                outline: none;
+                margin-bottom: 10px;
+            }
+            .text:focus
+            {
+                border: 2px solid rgb(21,144,220);
+
+            }
+            .sample
+            {
+                resize: none;
+            }
+            .btn
+            {
+                padding: 12px 25px;
+                box-sizing: border-box;
+                background-color: #002347;
+                color: #FDC632;
+                border: 1px solid #002347;
+                border-radius: 5px;
+            }
+            .btn:hover
+            {
+                background-color: #FDC632;
+                color: #002347;
+                border: 1px solid #FDC632;
+                cursor: pointer;
+            }
+        </style>
+</head>
+<body>
+   <div class="htmlForm">
+        <input type="text" class="text" placeholder="Enter Name">
+        <input type="text" class="text" placeholder="Enter Mobile No">
+        <input type="password" class="text" placeholder="Enter password">
+        <select class="text">
+            <option >select country</option>
+            <option >India</option>
+            <option >USA</option>
+            <option >Germany</option>
+        </select>
+        <textarea class="text sample" placeholder="Enter address" rows="5" ></textarea>
+        <input type="submit" value="SignUp" class="btn">
+   </div> 
+</body>
+</html> 

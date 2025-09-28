@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3-Variable</title>
+    <style>
+        :root
+        {
+            --redcolor:rgb(43, 222, 82);
+            --bluecolor:rgb(90, 113, 14);
+            --font20:30px;
+        }
+        .div1{
+            border:1px solid var(--redcolor);
+            box-sizing: border-box;
+            float: left;
+            width: 40%;
+            padding: 10px;
+        }
+        h2{
+            color: var(--redcolor);
+        }
+        p{
+            font-size: var(--font20);
+            color: var(--bluecolor);
+        }
+        span{
+            font-size: var(--font20);
+            color: var(--bluecolor);
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <h2>CSS-variable</h2>
+        <p>this is paragraph</p>
+        <span>this is sapn</span>
+    </div>
+</body>
+</html>

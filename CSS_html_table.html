@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css_html_table</title>
+    <style>
+        .table_container{
+            width: 60%;
+            /* border:1px solid black; */
+            /* box-sizing: border-box; */
+            overflow: auto;
+        }
+        .tbl
+        {
+            width: 100%;
+            border-collapse:collapse;
+        }
+        .tbl td , .tbl th 
+        {
+            border-bottom: 1px solid black;
+            box-sizing: border-box;
+            padding: 12px 0px;
+        }
+        .tbl td
+        {
+            text-align: center;
+
+        }
+        .tbl th
+        {
+            background-color: black;
+            color: white;
+        }
+
+        .tbl tr:nth-child(even)
+        {
+            background-color: lightyellow;
+        }
+        .tbl tr:nth-child(odd)
+        {
+            background-color: lightcoral;
+        }
+        .tbl tr:hover 
+        {
+            /* color: red; */
+            background-color:lightgray;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="table_container">
+        <table border="0px" class="tbl">
+            <tr>
+                <th>Roll No</th>
+                <th>Username</th>
+                <th>Email ID</th>
+                <th>Mobile No</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>nick</td>
+                <td>nick@gmail.com</td>
+                <td>557328847</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>atul</td>
+                <td>atul@gmail.com</td>
+                <td>525328847</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>john</td>
+                <td>john@gmail.com</td>
+                <td>557328847</td>
+            </tr>            <tr>
+                <td>4</td>
+                <td>saks</td>
+                <td>saks@gmail.com</td>
+                <td>99214784</td>
+            </tr>
+            
+        </table>
+    </div>
+</body>
+</html>

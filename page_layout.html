@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page_layout</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <style>
+        body,p
+        {
+           margin: 0;
+            padding: 0;
+        }
+        .wrapper
+        {
+            width: 100%;
+            border: solid;
+            box-sizing: border-box;
+            float: left;
+        }
+        .header,.footer
+        {
+            width: 100%;
+            padding: 10px;
+            background-color: aqua;
+            text-align: center;
+            box-sizing: border-box;
+            float: left;
+        }
+        .menu
+        {
+            width: 100%;
+            padding:20px 0px ;
+            background-color: aliceblue;
+        
+            text-align: center;
+            float: left;
+        }
+        .left,.right
+        {
+            width: 10%;
+            padding: 250px 0px;
+            background-color: lightgray;
+         ;
+            text-align: center;
+            box-sizing: border-box;
+            float: left;
+        }
+        .middle
+        {
+            width: 80%;
+            padding: 250px 0px;
+            background-color: cadetblue;
+          
+            text-align: center;
+            box-sizing: border-box;
+            float: left;
+        }
+        .logo
+        {
+            width: 100px;
+            border: 1px solid red;
+            box-sizing: border-box;
+            height: 100px;
+            float: left;
+        }
+        .socialIcon
+        {
+            width: 20%;
+            border: 1px solid red;
+            box-sizing: border-box;
+            float: right;
+        }
+        .icon
+        {
+            width: 23%;
+            float: left;
+            padding: 15px 0px;
+            box-sizing: border-box;
+            background-color: aliceblue;
+            margin: 0px 1%;
+        }
+        .fac
+        {
+            background-color:blue;
+        }
+        .fac_icon
+        {
+            color: white;
+            font-size: 20px;
+        }
+        .twi
+        {
+            background-color: blue;
+        }
+        .twi_icon{
+            color: navy;
+            font-size: 20px;
+        }
+        .sni{
+            background-color:blue;
+        }
+        .sni_icon{
+            color: yellow;
+        }
+        .ins{
+            background-color: blue;
+        }
+        .ins_icon{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="logo">
+                <img src="../html/images/pexels-pixabay-269077.jpg" width="100px" height="100px" alt="tata_logo">
+            </div>
+            <div class="socialIcon">
+                <div class="icon fac">
+                    <i class="fab fa-facebook-f fac_icon"></i>
+                </div>
+                <div class="icon twi">
+                    <i class="fab fa-twitter twi_icon"></i>
+                </div>
+                <div class="icon ins">
+                    <i class="fab fa-instagram-square ins_icon"></i>
+                </div>
+                <div class="icon sni">
+                    <i class="fab fa-snapchat-square sni_icon"></i>
+                </div>
+            </div> 
+        </div>
+        <div class="menu">
+            <p>menu</p>
+        </div>
+        <div class="left">
+            <p>left</p>
+        </div>
+        <div class="middle">
+            <p>middle</p>
+        </div>
+        <div class="right">
+            <p>right</p>
+        </div>
+        <div class="footer">
+            <p>footer</p>
+        </div>
+    </div>
+</body>
+</html>

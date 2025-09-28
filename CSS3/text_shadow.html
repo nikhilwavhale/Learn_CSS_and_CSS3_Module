@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3-text and box shadow</title>
+    <style>
+        .div1{
+            width: 10%;
+            height: 100px;
+            border: 1px solid black;
+            box-sizing: border-box;
+                     /* top, right, bottom ,left */
+            margin: 100px 0px 0px 50%;
+            /* box-shadow: 5px 10px 10px lightgray; */
+            /* box-shadow: 0px 0px 10px red; */
+          
+        }
+        .div1:hover{
+            box-shadow: 0px 0px 10px rgb(33, 186, 27),5px 5px 7px red;
+        }
+        .para{
+            text-shadow: 2px 2px 1px red;
+            /* text-shadow: 0px 0px 5px blue; */
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="div1"></div>
+
+    <p class="para">Hello It View!</p>
+</body>
+</html>

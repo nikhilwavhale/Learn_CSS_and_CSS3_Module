@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSEUDO_ELEMENT</title>
+    <style>
+        p::first-letter
+        {
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        p::first-line
+        {
+            color: brown;
+        }
+        p::selection
+        {
+            background-color: lightgray ;
+            color: blue;
+        }
+        p::after{
+            /* content: '-'; */
+            content: url(../html/images/pexels-pixabay-269077.jpg);
+           
+        }
+
+        P::before
+        {
+            content: '-';
+        }
+        ul li::marker
+        {
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Pseudo element </h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni voluptatem consequuntur laudantium sapiente consequatur nobis illo modi minus blanditiis doloremque, doloribus inventore natus tenetur sequi quidem qui. Praesentium, quae quidem?
+    Voluptas quia voluptates voluptatem cumque quae magni, libero ipsum. Quibusdam voluptatum consectetur quas repellat accusantium quisquam! At minima obcaecati assumenda enim officiis dolorum adipisci nisi ducimus ipsa, quisquam, vero reprehenderit.
+    Nostrum reprehenderit debitis, blanditiis unde saepe quo. Ipsam eos obcaecati delectus quaerat velit sapiente iure illum? Consequuntur, dolor! Eaque ea dolorem iste velit voluptas quis quos reiciendis hic ullam aliquid?</p>
+    <ul>
+        <li>hello</li>
+        <li> hi </li>
+        <li> see you</li>
+    </ul>
+</body>
+</html>
